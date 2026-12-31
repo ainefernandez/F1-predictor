@@ -1,11 +1,14 @@
 name: f1predictor-env
 channels:
   - conda-forge
-  - defaults
+  - nodefaults
 dependencies:
   - python=3.12
-  - fastf1
+  - requests
   - pandas
-  - matplotlib
   - numpy
+  - pyarrow
   - scikit-learn
+  - lightgbm
+  - scipy
+  - matplotlib
