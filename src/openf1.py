@@ -10,6 +10,8 @@ def get(endpoint, **params):
     for attempt in range(5):
         r = requests.get(f"{BASE}/{endpoint}", params=params, timeout=30)
         time.sleep(2.1)  # stay under 30 requests/min
+        if r.status_code == 404:  # OpenF1 has nothing for this request
+            return pd.DataFrame()
         if r.status_code != 429:
             r.raise_for_status()
             return pd.DataFrame(r.json())
@@ -19,12 +21,17 @@ def get(endpoint, **params):
 
 def load_laps(session_key):
     laps = get("laps", session_key=session_key)
+    if laps.empty:
+        raise ValueError(f"No laps for session {session_key}")
     drivers = get("drivers", session_key=session_key)
     stints = get("stints", session_key=session_key)
 
     laps = laps.merge(
         drivers[["driver_number", "name_acronym", "team_name"]],
         on="driver_number", how="left")
+
+    if stints.empty:
+        return laps.assign(compound=None, tyre_life=float("nan"))
 
     # one row per lap in each stint, so compound joins cleanly
     st = stints.dropna(subset=["lap_start", "lap_end"]).copy()
