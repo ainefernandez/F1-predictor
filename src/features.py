@@ -10,6 +10,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+import circuits
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 DATA = ROOT / "data" / "processed"
@@ -25,6 +27,7 @@ GROUPS = {
                  "best_rank", "ideal_rank", "team_rank"],
     "form": ["driver_form", "team_form", "driver_places", "team_places"],
     "teammate": ["mate_gap"],
+    "circuit": ["circuit_fit"],
     "quality": ["practice_laps", "practice_wet", "has_fp2", "season_sessions"],
 }
 FEATURES = [f for group in GROUPS.values() for f in group]
@@ -170,6 +173,7 @@ def build(target, index):
         combine_practice(sessions), on=["meeting_key", "driver_number"], how="left")
     df["soft_gap"] = df["soft_gap"].fillna(df["best_gap"])
     df["practice_laps"] = df["practice_laps"].fillna(0)
+    df = circuits.add_circuit_fit(df, index, *circuits.load_history())
     return add_ranks(df).sort_values(["date", "position"]).reset_index(drop=True)
 
 

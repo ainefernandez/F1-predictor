@@ -24,7 +24,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "processed"
 OUT = ROOT / "predictions"
 
-FEATURES = ["best_rank", "ideal_rank", "team_rank", "driver_places", "team_places"]
+FEATURES = ["best_rank", "ideal_rank", "team_rank", "driver_places", "team_places",
+            "circuit_fit"]
 TRUST = ["practice_laps", "practice_wet", "has_fp2", "season_sessions"]
 MAX_GAP = 5.0
 EXAM_YEAR = 2026
@@ -101,6 +102,19 @@ def summary(season):
     return pd.DataFrame(rows).to_string(index=False)
 
 
+def hits(season):
+    """How many qualifyings were called completely right."""
+    rows = []
+    for name in ["baseline", *MODELS]:
+        s = score_sessions(season, name)
+        row = {"method": name}
+        for col in ["pole", "top3_any", "top3_exact", "top10_any", "top10_exact"]:
+            row[col] = f"{int(s[col].sum())}/{len(s)}"
+        row["exact_places_in_top10"] = round(s["places"].mean(), 2)
+        rows.append(row)
+    return pd.DataFrame(rows).to_string(index=False)
+
+
 def main(args):
     years = [int(a) for a in args if a.isdigit()] or [EXAM_YEAR - 2, EXAM_YEAR - 1]
     if EXAM_YEAR in years and "--final" not in args:
@@ -119,6 +133,8 @@ def main(args):
     if len(seasons) > 1:
         print("\nAll together")
         print(summary(pd.concat(seasons)))
+    print("\nCompletely right (any = right drivers, exact = right order too)")
+    print(hits(pd.concat(seasons)))
     print(f"\n{years[-1]} race by race, linear model")
     print(races(seasons[-1], "linear").to_string(index=False))
 
