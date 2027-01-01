@@ -1,0 +1,599 @@
+year,round,location,session_name,name_acronym,team,position,pace,baseline,linear,lightgbm
+2024,1,Sakhir,Qualifying,VER,Red Bull Racing,1.0,-0.849,4.5,-0.703,-0.603
+2024,1,Sakhir,Qualifying,LEC,Ferrari,2.0,-0.593,5.5,-0.547,-0.662
+2024,1,Sakhir,Qualifying,RUS,Mercedes,3.0,-0.506,3.5,-0.604,-0.406
+2024,1,Sakhir,Qualifying,SAI,Ferrari,4.0,-0.481,7.0,-0.309,-0.293
+2024,1,Sakhir,Qualifying,PER,Red Bull Racing,5.0,-0.448,9.75,-0.26,-0.223
+2024,1,Sakhir,Qualifying,ALO,Aston Martin,6.0,-0.442,7.25,-0.198,-0.079
+2024,1,Sakhir,Qualifying,NOR,McLaren,7.0,-0.361,5.0,-0.513,-0.692
+2024,1,Sakhir,Qualifying,PIA,McLaren,8.0,-0.284,6.75,-0.384,-0.283
+2024,1,Sakhir,Qualifying,HAM,Mercedes,9.0,-0.254,3.5,-0.549,-0.706
+2024,1,Sakhir,Qualifying,HUL,Haas F1 Team,10.0,0.635,11.5,0.178,0.015
+2024,1,Sakhir,Qualifying,TSU,Racing Bulls,11.0,-0.04,10.0,0.024,0.076
+2024,1,Sakhir,Qualifying,STR,Aston Martin,12.0,0.04,13.5,0.235,0.219
+2024,1,Sakhir,Qualifying,ALB,Williams,13.0,0.063,15.75,0.279,0.216
+2024,1,Sakhir,Qualifying,RIC,Racing Bulls,14.0,0.127,6.75,-0.11,-0.079
+2024,1,Sakhir,Qualifying,MAG,Haas F1 Team,15.0,0.408,17.25,0.441,0.396
+2024,1,Sakhir,Qualifying,BOT,Audi,16.0,0.267,13.0,0.216,0.125
+2024,1,Sakhir,Qualifying,ZHO,Audi,17.0,0.268,18.0,0.494,0.615
+2024,1,Sakhir,Qualifying,SAR,Williams,18.0,0.282,18.0,0.529,0.647
+2024,1,Sakhir,Qualifying,OCO,Alpine,19.0,0.308,19.0,0.377,0.489
+2024,1,Sakhir,Qualifying,GAS,Alpine,20.0,0.481,14.5,0.211,0.339
+2024,2,Jeddah,Qualifying,VER,Red Bull Racing,1.0,-1.213,1.25,-0.885,-0.771
+2024,2,Jeddah,Qualifying,LEC,Ferrari,2.0,-0.849,3.5,-0.72,-0.556
+2024,2,Jeddah,Qualifying,PER,Red Bull Racing,3.0,-0.83,4.0,-0.465,-0.229
+2024,2,Jeddah,Qualifying,ALO,Aston Martin,4.0,-0.786,4.25,-0.359,-0.442
+2024,2,Jeddah,Qualifying,PIA,McLaren,5.0,-0.508,9.0,-0.339,-0.329
+2024,2,Jeddah,Qualifying,NOR,McLaren,6.0,-0.459,5.5,-0.406,-0.294
+2024,2,Jeddah,Qualifying,RUS,Mercedes,7.0,-0.249,3.5,-0.594,-0.431
+2024,2,Jeddah,Qualifying,HAM,Mercedes,8.0,-0.084,7.0,-0.388,-0.359
+2024,2,Jeddah,Qualifying,TSU,Racing Bulls,9.0,0.016,10.75,0.257,0.312
+2024,2,Jeddah,Qualifying,STR,Aston Martin,10.0,0.044,8.25,0.09,0.126
+2024,2,Jeddah,Qualifying,BEA,Ferrari,11.0,-0.18,20.0,-0.121,0.026
+2024,2,Jeddah,Qualifying,ALB,Williams,12.0,0.205,13.5,0.194,0.256
+2024,2,Jeddah,Qualifying,MAG,Haas F1 Team,13.0,0.251,15.0,0.439,0.535
+2024,2,Jeddah,Qualifying,RIC,Racing Bulls,14.0,0.256,16.5,0.328,0.389
+2024,2,Jeddah,Qualifying,HUL,Haas F1 Team,15.0,0.0,14.0,0.295,0.322
+2024,2,Jeddah,Qualifying,BOT,Audi,16.0,0.141,16.0,0.415,0.27
+2024,2,Jeddah,Qualifying,OCO,Alpine,17.0,0.477,15.5,0.244,0.352
+2024,2,Jeddah,Qualifying,GAS,Alpine,18.0,0.482,10.5,0.06,0.189
+2024,2,Jeddah,Qualifying,SAR,Williams,19.0,0.535,16.5,0.519,0.689
+2024,2,Jeddah,Qualifying,ZHO,Audi,,,15.5,0.503,0.53
+2024,3,Melbourne,Qualifying,VER,Red Bull Racing,1.0,-1.524,2.0,-0.877,-0.596
+2024,3,Melbourne,Qualifying,SAI,Ferrari,2.0,-1.168,7.0,-0.511,-0.421
+2024,3,Melbourne,Qualifying,PER,Red Bull Racing,3.0,-1.051,5.0,-0.554,-0.546
+2024,3,Melbourne,Qualifying,NOR,McLaren,4.0,-0.997,3.25,-0.388,-0.336
+2024,3,Melbourne,Qualifying,LEC,Ferrari,5.0,-0.839,1.75,-0.808,-0.95
+2024,3,Melbourne,Qualifying,PIA,McLaren,6.0,-0.659,9.5,-0.266,-0.266
+2024,3,Melbourne,Qualifying,RUS,Mercedes,7.0,-0.458,3.5,-0.545,-0.389
+2024,3,Melbourne,Qualifying,TSU,Racing Bulls,8.0,-0.374,7.5,0.079,0.103
+2024,3,Melbourne,Qualifying,STR,Aston Martin,9.0,0.0,11.0,0.029,0.05
+2024,3,Melbourne,Qualifying,ALO,Aston Martin,10.0,0.632,9.0,-0.209,-0.19
+2024,3,Melbourne,Qualifying,HAM,Mercedes,11.0,-0.169,8.5,-0.349,-0.34
+2024,3,Melbourne,Qualifying,ALB,Williams,12.0,0.103,12.5,0.29,0.575
+2024,3,Melbourne,Qualifying,BOT,Audi,13.0,0.331,18.0,0.441,0.57
+2024,3,Melbourne,Qualifying,MAG,Haas F1 Team,14.0,0.446,13.5,0.344,0.464
+2024,3,Melbourne,Qualifying,OCO,Alpine,15.0,0.801,16.5,0.43,0.525
+2024,3,Melbourne,Qualifying,HUL,Haas F1 Team,16.0,0.591,13.5,0.185,0.235
+2024,3,Melbourne,Qualifying,GAS,Alpine,17.0,0.599,16.0,0.356,0.296
+2024,3,Melbourne,Qualifying,RIC,Racing Bulls,18.0,0.734,13.5,0.167,0.178
+2024,3,Melbourne,Qualifying,ZHO,Audi,19.0,0.869,18.5,0.622,0.899
+2024,4,Suzuka,Qualifying,VER,Red Bull Racing,1.0,-0.999,1.0,-0.935,-0.829
+2024,4,Suzuka,Qualifying,PER,Red Bull Racing,2.0,-0.925,3.0,-0.592,-0.622
+2024,4,Suzuka,Qualifying,NOR,McLaren,3.0,-0.668,8.5,-0.364,-0.37
+2024,4,Suzuka,Qualifying,SAI,Ferrari,4.0,-0.45,4.0,-0.599,-0.71
+2024,4,Suzuka,Qualifying,ALO,Aston Martin,5.0,-0.445,6.5,-0.252,-0.105
+2024,4,Suzuka,Qualifying,PIA,McLaren,6.0,-0.361,8.0,-0.308,-0.215
+2024,4,Suzuka,Qualifying,HAM,Mercedes,7.0,-0.354,7.0,-0.418,-0.181
+2024,4,Suzuka,Qualifying,LEC,Ferrari,8.0,-0.332,4.0,-0.716,-0.647
+2024,4,Suzuka,Qualifying,RUS,Mercedes,9.0,-0.08,3.5,-0.571,-0.406
+2024,4,Suzuka,Qualifying,TSU,Racing Bulls,10.0,0.379,9.5,0.106,0.206
+2024,4,Suzuka,Qualifying,RIC,Racing Bulls,11.0,-0.012,18.5,0.388,0.808
+2024,4,Suzuka,Qualifying,HUL,Haas F1 Team,12.0,0.012,13.0,0.248,0.386
+2024,4,Suzuka,Qualifying,BOT,Audi,13.0,0.124,15.0,0.39,0.385
+2024,4,Suzuka,Qualifying,ALB,Williams,14.0,0.261,11.5,0.245,0.455
+2024,4,Suzuka,Qualifying,OCO,Alpine,15.0,0.376,14.75,0.279,0.643
+2024,4,Suzuka,Qualifying,STR,Aston Martin,16.0,0.296,13.5,0.083,0.484
+2024,4,Suzuka,Qualifying,GAS,Alpine,17.0,0.403,15.5,0.256,0.774
+2024,4,Suzuka,Qualifying,MAG,Haas F1 Team,18.0,0.416,16.0,0.437,0.576
+2024,4,Suzuka,Qualifying,SAR,Williams,19.0,0.425,18.75,0.607,1.075
+2024,4,Suzuka,Qualifying,ZHO,Audi,20.0,0.43,18.5,0.591,0.867
+2024,5,Shanghai,Sprint Qualifying,NOR,McLaren,1.0,-2.69,10.0,-0.545,-0.453
+2024,5,Shanghai,Sprint Qualifying,HAM,Mercedes,2.0,-1.621,14.0,-0.053,0.009
+2024,5,Shanghai,Sprint Qualifying,ALO,Aston Martin,3.0,-1.015,13.5,-0.092,-0.15
+2024,5,Shanghai,Sprint Qualifying,VER,Red Bull Racing,4.0,-0.919,2.0,-0.917,-0.803
+2024,5,Shanghai,Sprint Qualifying,SAI,Ferrari,5.0,-0.762,9.75,-0.288,-0.196
+2024,5,Shanghai,Sprint Qualifying,PER,Red Bull Racing,6.0,-0.625,3.5,-0.604,-0.58
+2024,5,Shanghai,Sprint Qualifying,LEC,Ferrari,7.0,-0.463,7.5,-0.433,-0.446
+2024,5,Shanghai,Sprint Qualifying,PIA,McLaren,8.0,-0.104,3.75,-0.437,-0.335
+2024,5,Shanghai,Sprint Qualifying,BOT,Audi,9.0,-0.058,12.5,0.25,0.609
+2024,5,Shanghai,Sprint Qualifying,ZHO,Audi,10.0,2.056,15.5,0.475,1.016
+2024,5,Shanghai,Sprint Qualifying,RUS,Mercedes,11.0,-0.078,12.0,-0.141,-0.212
+2024,5,Shanghai,Sprint Qualifying,MAG,Haas F1 Team,12.0,0.058,11.0,0.192,0.537
+2024,5,Shanghai,Sprint Qualifying,HUL,Haas F1 Team,13.0,0.063,8.5,0.012,0.429
+2024,5,Shanghai,Sprint Qualifying,RIC,Racing Bulls,14.0,0.143,11.5,0.154,0.229
+2024,5,Shanghai,Sprint Qualifying,STR,Aston Martin,15.0,0.275,6.0,-0.011,0.066
+2024,5,Shanghai,Sprint Qualifying,GAS,Alpine,16.0,0.472,19.5,0.321,0.649
+2024,5,Shanghai,Sprint Qualifying,OCO,Alpine,17.0,0.565,12.0,0.151,0.323
+2024,5,Shanghai,Sprint Qualifying,ALB,Williams,18.0,0.662,10.5,0.166,0.503
+2024,5,Shanghai,Sprint Qualifying,TSU,Racing Bulls,19.0,0.747,10.5,0.119,0.111
+2024,5,Shanghai,Sprint Qualifying,SAR,Williams,20.0,0.78,16.5,0.538,1.033
+2024,5,Shanghai,Qualifying,VER,Red Bull Racing,1.0,-1.1,2.0,-0.917,-0.803
+2024,5,Shanghai,Qualifying,PER,Red Bull Racing,2.0,-0.756,3.5,-0.604,-0.58
+2024,5,Shanghai,Qualifying,ALO,Aston Martin,3.0,-0.579,13.5,-0.092,-0.15
+2024,5,Shanghai,Qualifying,NOR,McLaren,4.0,-0.561,10.0,-0.545,-0.453
+2024,5,Shanghai,Qualifying,PIA,McLaren,5.0,-0.445,3.75,-0.437,-0.335
+2024,5,Shanghai,Qualifying,LEC,Ferrari,6.0,-0.428,7.5,-0.433,-0.446
+2024,5,Shanghai,Qualifying,SAI,Ferrari,7.0,-0.42,9.75,-0.288,-0.196
+2024,5,Shanghai,Qualifying,RUS,Mercedes,8.0,-0.274,12.0,-0.141,-0.212
+2024,5,Shanghai,Qualifying,HUL,Haas F1 Team,9.0,-0.092,8.5,0.012,0.429
+2024,5,Shanghai,Qualifying,BOT,Audi,10.0,-0.027,12.5,0.25,0.609
+2024,5,Shanghai,Qualifying,STR,Aston Martin,11.0,0.027,6.0,-0.011,0.066
+2024,5,Shanghai,Qualifying,RIC,Racing Bulls,12.0,0.129,11.5,0.154,0.229
+2024,5,Shanghai,Qualifying,OCO,Alpine,13.0,0.437,12.0,0.151,0.323
+2024,5,Shanghai,Qualifying,ALB,Williams,14.0,0.456,10.5,0.166,0.503
+2024,5,Shanghai,Qualifying,GAS,Alpine,15.0,0.693,19.5,0.321,0.649
+2024,5,Shanghai,Qualifying,ZHO,Audi,16.0,0.308,15.5,0.475,1.016
+2024,5,Shanghai,Qualifying,MAG,Haas F1 Team,17.0,0.32,11.0,0.192,0.537
+2024,5,Shanghai,Qualifying,HAM,Mercedes,18.0,0.381,14.0,-0.053,0.009
+2024,5,Shanghai,Qualifying,TSU,Racing Bulls,19.0,0.564,10.5,0.119,0.111
+2024,5,Shanghai,Qualifying,SAR,Williams,20.0,1.214,16.5,0.538,1.033
+2024,6,Miami,Sprint Qualifying,VER,Red Bull Racing,1.0,-0.843,1.0,-0.898,-0.846
+2024,6,Miami,Sprint Qualifying,LEC,Ferrari,2.0,-0.719,13.0,-0.334,-0.579
+2024,6,Miami,Sprint Qualifying,PER,Red Bull Racing,3.0,-0.575,4.0,-0.551,-0.276
+2024,6,Miami,Sprint Qualifying,RIC,Racing Bulls,4.0,-0.383,12.5,0.218,0.288
+2024,6,Miami,Sprint Qualifying,SAI,Ferrari,5.0,-0.316,3.5,-0.497,-0.578
+2024,6,Miami,Sprint Qualifying,PIA,McLaren,6.0,-0.249,4.5,-0.516,-0.739
+2024,6,Miami,Sprint Qualifying,STR,Aston Martin,7.0,-0.005,7.75,0.094,0.216
+2024,6,Miami,Sprint Qualifying,ALO,Aston Martin,8.0,0.045,12.0,-0.132,-0.267
+2024,6,Miami,Sprint Qualifying,NOR,McLaren,9.0,0.106,9.5,-0.64,-0.447
+2024,6,Miami,Sprint Qualifying,HUL,Haas F1 Team,10.0,0.11,12.75,0.04,-0.037
+2024,6,Miami,Sprint Qualifying,RUS,Mercedes,11.0,-0.037,6.0,-0.462,-0.356
+2024,6,Miami,Sprint Qualifying,HAM,Mercedes,12.0,-0.005,8.0,-0.266,-0.257
+2024,6,Miami,Sprint Qualifying,OCO,Alpine,13.0,0.005,13.0,0.252,0.232
+2024,6,Miami,Sprint Qualifying,MAG,Haas F1 Team,14.0,0.273,14.0,0.28,0.18
+2024,6,Miami,Sprint Qualifying,TSU,Racing Bulls,15.0,-0.049,10.25,0.12,0.289
+2024,6,Miami,Sprint Qualifying,GAS,Alpine,16.0,0.517,14.5,0.25,0.268
+2024,6,Miami,Sprint Qualifying,ZHO,Audi,17.0,0.61,16.5,0.557,1.03
+2024,6,Miami,Sprint Qualifying,BOT,Audi,18.0,0.716,13.75,0.319,0.448
+2024,6,Miami,Sprint Qualifying,SAR,Williams,19.0,0.933,19.0,0.664,0.989
+2024,6,Miami,Sprint Qualifying,ALB,Williams,20.0,1.282,14.5,0.331,0.362
+2024,6,Miami,Qualifying,VER,Red Bull Racing,1.0,-1.064,1.0,-0.898,-0.846
+2024,6,Miami,Qualifying,LEC,Ferrari,2.0,-0.902,13.0,-0.334,-0.579
+2024,6,Miami,Qualifying,SAI,Ferrari,3.0,-0.818,3.5,-0.497,-0.578
+2024,6,Miami,Qualifying,PER,Red Bull Racing,4.0,-0.813,4.0,-0.551,-0.276
+2024,6,Miami,Qualifying,NOR,McLaren,5.0,-0.659,9.5,-0.64,-0.447
+2024,6,Miami,Qualifying,PIA,McLaren,6.0,-0.566,4.5,-0.516,-0.739
+2024,6,Miami,Qualifying,RUS,Mercedes,7.0,-0.117,6.0,-0.462,-0.356
+2024,6,Miami,Qualifying,HAM,Mercedes,8.0,-0.071,8.0,-0.266,-0.257
+2024,6,Miami,Qualifying,HUL,Haas F1 Team,9.0,-0.026,12.75,0.04,-0.037
+2024,6,Miami,Qualifying,TSU,Racing Bulls,10.0,0.026,10.25,0.12,0.289
+2024,6,Miami,Qualifying,STR,Aston Martin,11.0,-0.057,7.75,0.094,0.216
+2024,6,Miami,Qualifying,GAS,Alpine,12.0,0.059,14.5,0.25,0.268
+2024,6,Miami,Qualifying,OCO,Alpine,13.0,0.113,13.0,0.252,0.232
+2024,6,Miami,Qualifying,ALB,Williams,14.0,0.161,14.5,0.331,0.362
+2024,6,Miami,Qualifying,ALO,Aston Martin,15.0,0.177,12.0,-0.132,-0.267
+2024,6,Miami,Qualifying,BOT,Audi,16.0,0.17,13.75,0.319,0.448
+2024,6,Miami,Qualifying,SAR,Williams,17.0,0.198,19.0,0.664,0.989
+2024,6,Miami,Qualifying,RIC,Racing Bulls,18.0,0.346,12.5,0.218,0.288
+2024,6,Miami,Qualifying,MAG,Haas F1 Team,19.0,0.349,14.0,0.28,0.18
+2024,6,Miami,Qualifying,ZHO,Audi,20.0,0.583,16.5,0.557,1.03
+2024,7,Imola,Qualifying,VER,Red Bull Racing,1.0,-1.123,3.5,-0.901,-0.756
+2024,7,Imola,Qualifying,PIA,McLaren,2.0,-1.024,5.0,-0.507,-0.284
+2024,7,Imola,Qualifying,NOR,McLaren,3.0,-1.001,6.0,-0.632,-0.56
+2024,7,Imola,Qualifying,LEC,Ferrari,4.0,-0.823,3.0,-0.749,-0.792
+2024,7,Imola,Qualifying,SAI,Ferrari,5.0,-0.471,3.5,-0.565,-0.295
+2024,7,Imola,Qualifying,RUS,Mercedes,6.0,-0.47,5.0,-0.415,-0.36
+2024,7,Imola,Qualifying,TSU,Racing Bulls,7.0,-0.161,11.0,0.091,0.085
+2024,7,Imola,Qualifying,HAM,Mercedes,8.0,-0.109,8.5,-0.359,-0.285
+2024,7,Imola,Qualifying,RIC,Racing Bulls,9.0,0.119,12.0,0.126,0.16
+2024,7,Imola,Qualifying,HUL,Haas F1 Team,10.0,0.528,11.0,0.098,0.128
+2024,7,Imola,Qualifying,PER,Red Bull Racing,11.0,-0.266,3.5,-0.527,-0.27
+2024,7,Imola,Qualifying,OCO,Alpine,12.0,0.0,14.5,0.339,0.273
+2024,7,Imola,Qualifying,STR,Aston Martin,13.0,0.115,13.0,0.139,0.015
+2024,7,Imola,Qualifying,ALB,Williams,14.0,0.392,17.75,0.43,0.731
+2024,7,Imola,Qualifying,GAS,Alpine,15.0,0.633,13.5,0.285,0.316
+2024,7,Imola,Qualifying,BOT,Audi,16.0,0.293,14.5,0.364,0.067
+2024,7,Imola,Qualifying,ZHO,Audi,17.0,0.568,19.0,0.619,0.735
+2024,7,Imola,Qualifying,MAG,Haas F1 Team,18.0,0.595,17.25,0.453,0.617
+2024,7,Imola,Qualifying,ALO,Aston Martin,19.0,0.678,8.5,-0.206,-0.197
+2024,7,Imola,Qualifying,SAR,Williams,,,20.0,0.724,0.856
+2024,8,Monaco,Qualifying,LEC,Ferrari,1.0,-1.125,1.75,-0.733,-0.736
+2024,8,Monaco,Qualifying,PIA,McLaren,2.0,-0.906,4.5,-0.553,-0.482
+2024,8,Monaco,Qualifying,SAI,Ferrari,3.0,-0.772,6.5,-0.535,-0.417
+2024,8,Monaco,Qualifying,NOR,McLaren,4.0,-0.738,4.0,-0.598,-0.305
+2024,8,Monaco,Qualifying,RUS,Mercedes,5.0,-0.737,5.5,-0.508,-0.34
+2024,8,Monaco,Qualifying,VER,Red Bull Racing,6.0,-0.703,4.0,-0.713,-0.419
+2024,8,Monaco,Qualifying,HAM,Mercedes,7.0,-0.626,5.0,-0.445,-0.547
+2024,8,Monaco,Qualifying,TSU,Racing Bulls,8.0,-0.289,12.5,0.078,-0.08
+2024,8,Monaco,Qualifying,ALB,Williams,9.0,-0.161,15.5,0.364,-0.013
+2024,8,Monaco,Qualifying,GAS,Alpine,10.0,0.356,17.0,0.393,0.625
+2024,8,Monaco,Qualifying,OCO,Alpine,11.0,-0.11,14.5,0.406,0.327
+2024,8,Monaco,Qualifying,RIC,Racing Bulls,12.0,0.169,11.25,0.091,-0.161
+2024,8,Monaco,Qualifying,STR,Aston Martin,13.0,0.284,9.75,-0.056,-0.147
+2024,8,Monaco,Qualifying,ALO,Aston Martin,14.0,0.127,7.25,-0.24,-0.201
+2024,8,Monaco,Qualifying,SAR,Williams,15.0,0.128,19.5,0.678,0.489
+2024,8,Monaco,Qualifying,PER,Red Bull Racing,16.0,0.184,8.5,-0.349,-0.238
+2024,8,Monaco,Qualifying,BOT,Audi,17.0,0.82,14.0,0.322,0.066
+2024,8,Monaco,Qualifying,ZHO,Audi,18.0,1.545,19.0,0.625,0.685
+2024,8,Monaco,Qualifying,HUL,Haas F1 Team,,0.11,13.5,0.177,-0.158
+2024,8,Monaco,Qualifying,MAG,Haas F1 Team,,0.514,16.5,0.449,0.034
+2024,9,Montréal,Qualifying,RUS,Mercedes,1.0,-0.92,5.5,-0.478,-0.338
+2024,9,Montréal,Qualifying,VER,Red Bull Racing,2.0,-0.92,8.0,-0.597,-0.509
+2024,9,Montréal,Qualifying,NOR,McLaren,3.0,-0.891,3.25,-0.53,-0.711
+2024,9,Montréal,Qualifying,PIA,McLaren,4.0,-0.777,10.0,-0.267,-0.455
+2024,9,Montréal,Qualifying,RIC,Racing Bulls,5.0,-0.673,8.75,0.066,0.108
+2024,9,Montréal,Qualifying,ALO,Aston Martin,6.0,-0.603,7.0,-0.319,-0.161
+2024,9,Montréal,Qualifying,HAM,Mercedes,7.0,-0.531,9.0,-0.337,-0.3
+2024,9,Montréal,Qualifying,TSU,Racing Bulls,8.0,-0.345,11.25,0.059,0.059
+2024,9,Montréal,Qualifying,STR,Aston Martin,9.0,0.054,7.75,-0.074,0.317
+2024,9,Montréal,Qualifying,ALB,Williams,10.0,0.186,13.5,0.153,0.39
+2024,9,Montréal,Qualifying,LEC,Ferrari,11.0,-0.057,4.0,-0.802,-0.741
+2024,9,Montréal,Qualifying,SAI,Ferrari,12.0,-0.006,3.5,-0.634,-0.248
+2024,9,Montréal,Qualifying,SAR,Williams,13.0,0.006,17.0,0.532,0.732
+2024,9,Montréal,Qualifying,MAG,Haas F1 Team,14.0,0.255,13.0,0.352,0.595
+2024,9,Montréal,Qualifying,GAS,Alpine,15.0,0.289,17.0,0.386,0.734
+2024,9,Montréal,Qualifying,PER,Red Bull Racing,16.0,0.227,9.0,-0.227,-0.164
+2024,9,Montréal,Qualifying,BOT,Audi,17.0,0.282,16.5,0.452,0.63
+2024,9,Montréal,Qualifying,OCO,Alpine,18.0,0.377,13.5,0.315,0.576
+2024,9,Montréal,Qualifying,HUL,Haas F1 Team,19.0,1.126,13.0,0.16,0.516
+2024,9,Montréal,Qualifying,ZHO,Audi,20.0,1.56,19.5,0.68,1.03
+2024,10,Barcelona,Qualifying,NOR,McLaren,1.0,-0.969,2.75,-0.664,-0.748
+2024,10,Barcelona,Qualifying,VER,Red Bull Racing,2.0,-0.941,2.5,-0.822,-0.877
+2024,10,Barcelona,Qualifying,HAM,Mercedes,3.0,-0.523,4.25,-0.458,-0.677
+2024,10,Barcelona,Qualifying,RUS,Mercedes,4.0,-0.521,7.0,-0.555,-0.398
+2024,10,Barcelona,Qualifying,LEC,Ferrari,5.0,-0.481,4.25,-0.613,-0.574
+2024,10,Barcelona,Qualifying,SAI,Ferrari,6.0,-0.474,4.0,-0.562,-0.333
+2024,10,Barcelona,Qualifying,GAS,Alpine,7.0,-0.305,10.5,0.079,0.264
+2024,10,Barcelona,Qualifying,PER,Red Bull Racing,8.0,-0.019,9.5,-0.323,-0.214
+2024,10,Barcelona,Qualifying,OCO,Alpine,9.0,0.071,12.25,0.155,0.074
+2024,10,Barcelona,Qualifying,PIA,McLaren,10.0,-0.283,4.75,-0.516,-0.396
+2024,10,Barcelona,Qualifying,ALO,Aston Martin,11.0,-0.119,13.5,0.019,0.142
+2024,10,Barcelona,Qualifying,BOT,Audi,12.0,0.019,15.0,0.334,0.371
+2024,10,Barcelona,Qualifying,HUL,Haas F1 Team,13.0,0.135,12.5,0.153,0.265
+2024,10,Barcelona,Qualifying,STR,Aston Martin,14.0,0.222,14.5,0.257,0.121
+2024,10,Barcelona,Qualifying,ZHO,Audi,15.0,0.734,18.5,0.595,0.778
+2024,10,Barcelona,Qualifying,MAG,Haas F1 Team,16.0,0.3,15.0,0.345,0.195
+2024,10,Barcelona,Qualifying,TSU,Racing Bulls,17.0,0.366,11.75,0.166,0.104
+2024,10,Barcelona,Qualifying,RIC,Racing Bulls,18.0,0.491,12.25,0.182,0.092
+2024,10,Barcelona,Qualifying,ALB,Williams,19.0,0.6,16.75,0.415,0.706
+2024,10,Barcelona,Qualifying,SAR,Williams,20.0,1.094,18.5,0.68,0.995
+2024,11,Spielberg,Sprint Qualifying,VER,Red Bull Racing,1.0,-1.449,1.0,-0.841,-0.96
+2024,11,Spielberg,Sprint Qualifying,NOR,McLaren,2.0,-1.305,7.5,-0.664,-0.54
+2024,11,Spielberg,Sprint Qualifying,PIA,McLaren,3.0,-0.983,3.5,-0.587,-0.721
+2024,11,Spielberg,Sprint Qualifying,RUS,Mercedes,4.0,-0.88,5.75,-0.47,-0.403
+2024,11,Spielberg,Sprint Qualifying,SAI,Ferrari,5.0,-0.769,5.0,-0.596,-0.31
+2024,11,Spielberg,Sprint Qualifying,HAM,Mercedes,6.0,-0.546,6.0,-0.398,-0.172
+2024,11,Spielberg,Sprint Qualifying,PER,Red Bull Racing,7.0,0.595,10.5,-0.274,-0.202
+2024,11,Spielberg,Sprint Qualifying,OCO,Alpine,8.0,0.739,9.5,0.105,0.235
+2024,11,Spielberg,Sprint Qualifying,GAS,Alpine,9.0,1.547,10.5,0.161,0.263
+2024,11,Spielberg,Sprint Qualifying,LEC,Ferrari,10.0,-0.57,3.25,-0.701,-0.717
+2024,11,Spielberg,Sprint Qualifying,MAG,Haas F1 Team,11.0,-0.139,19.0,0.459,0.774
+2024,11,Spielberg,Sprint Qualifying,STR,Aston Martin,12.0,-0.076,9.0,0.053,0.003
+2024,11,Spielberg,Sprint Qualifying,ALO,Aston Martin,13.0,-0.029,12.5,-0.104,0.098
+2024,11,Spielberg,Sprint Qualifying,TSU,Racing Bulls,14.0,0.098,8.5,0.084,0.203
+2024,11,Spielberg,Sprint Qualifying,SAR,Williams,15.0,0.029,19.0,0.706,1.033
+2024,11,Spielberg,Sprint Qualifying,RIC,Racing Bulls,16.0,0.125,14.0,0.144,0.201
+2024,11,Spielberg,Sprint Qualifying,HUL,Haas F1 Team,17.0,0.128,15.5,0.276,0.298
+2024,11,Spielberg,Sprint Qualifying,BOT,Audi,18.0,0.344,16.0,0.406,0.547
+2024,11,Spielberg,Sprint Qualifying,ALB,Williams,19.0,0.389,17.0,0.461,0.693
+2024,11,Spielberg,Sprint Qualifying,ZHO,Audi,20.0,1.064,17.0,0.639,1.047
+2024,11,Spielberg,Qualifying,VER,Red Bull Racing,1.0,-1.452,1.0,-0.841,-0.96
+2024,11,Spielberg,Qualifying,NOR,McLaren,2.0,-0.823,7.5,-0.664,-0.54
+2024,11,Spielberg,Qualifying,RUS,Mercedes,3.0,-0.634,5.75,-0.47,-0.403
+2024,11,Spielberg,Qualifying,SAI,Ferrari,4.0,-0.617,5.0,-0.596,-0.31
+2024,11,Spielberg,Qualifying,HAM,Mercedes,5.0,-0.536,6.0,-0.398,-0.172
+2024,11,Spielberg,Qualifying,LEC,Ferrari,6.0,-0.316,3.25,-0.701,-0.717
+2024,11,Spielberg,Qualifying,PIA,McLaren,7.0,-0.31,3.5,-0.587,-0.721
+2024,11,Spielberg,Qualifying,PER,Red Bull Racing,8.0,-0.071,10.5,-0.274,-0.202
+2024,11,Spielberg,Qualifying,HUL,Haas F1 Team,9.0,0.214,15.5,0.276,0.298
+2024,11,Spielberg,Qualifying,OCO,Alpine,10.0,0.988,9.5,0.105,0.235
+2024,11,Spielberg,Qualifying,RIC,Racing Bulls,11.0,-0.099,14.0,0.144,0.201
+2024,11,Spielberg,Qualifying,MAG,Haas F1 Team,12.0,-0.009,19.0,0.459,0.774
+2024,11,Spielberg,Qualifying,GAS,Alpine,13.0,0.009,10.5,0.161,0.263
+2024,11,Spielberg,Qualifying,TSU,Racing Bulls,14.0,0.092,8.5,0.084,0.203
+2024,11,Spielberg,Qualifying,ALO,Aston Martin,15.0,0.444,12.5,-0.104,0.098
+2024,11,Spielberg,Qualifying,ALB,Williams,16.0,0.128,17.0,0.461,0.693
+2024,11,Spielberg,Qualifying,STR,Aston Martin,17.0,0.256,9.0,0.053,0.003
+2024,11,Spielberg,Qualifying,BOT,Audi,18.0,0.299,16.0,0.406,0.547
+2024,11,Spielberg,Qualifying,SAR,Williams,19.0,0.313,19.0,0.706,1.033
+2024,11,Spielberg,Qualifying,ZHO,Audi,20.0,0.63,17.0,0.639,1.047
+2024,12,Silverstone,Qualifying,RUS,Mercedes,1.0,-0.974,4.0,-0.545,-0.233
+2024,12,Silverstone,Qualifying,HAM,Mercedes,2.0,-0.775,6.0,-0.361,-0.32
+2024,12,Silverstone,Qualifying,NOR,McLaren,3.0,-0.728,1.25,-0.783,-0.774
+2024,12,Silverstone,Qualifying,VER,Red Bull Racing,4.0,-0.527,2.75,-0.808,-0.518
+2024,12,Silverstone,Qualifying,PIA,McLaren,5.0,-0.487,3.5,-0.622,-0.607
+2024,12,Silverstone,Qualifying,HUL,Haas F1 Team,6.0,-0.37,12.5,0.182,0.096
+2024,12,Silverstone,Qualifying,SAI,Ferrari,7.0,-0.17,8.5,-0.538,-0.425
+2024,12,Silverstone,Qualifying,STR,Aston Martin,8.0,-0.082,8.0,-0.1,-0.079
+2024,12,Silverstone,Qualifying,ALB,Williams,9.0,-0.018,16.0,0.434,0.264
+2024,12,Silverstone,Qualifying,ALO,Aston Martin,10.0,0.305,8.5,-0.16,-0.077
+2024,12,Silverstone,Qualifying,LEC,Ferrari,11.0,-0.073,8.5,-0.576,-0.43
+2024,12,Silverstone,Qualifying,SAR,Williams,12.0,0.018,18.75,0.655,1.034
+2024,12,Silverstone,Qualifying,TSU,Racing Bulls,13.0,0.127,15.0,0.283,0.22
+2024,12,Silverstone,Qualifying,ZHO,Audi,14.0,0.819,18.0,0.579,0.61
+2024,12,Silverstone,Qualifying,RIC,Racing Bulls,15.0,0.914,13.5,0.227,0.228
+2024,12,Silverstone,Qualifying,BOT,Audi,16.0,1.204,15.75,0.385,0.369
+2024,12,Silverstone,Qualifying,MAG,Haas F1 Team,17.0,1.728,17.5,0.447,0.649
+2024,12,Silverstone,Qualifying,OCO,Alpine,18.0,3.554,11.0,0.176,0.271
+2024,12,Silverstone,Qualifying,PER,Red Bull Racing,19.0,4.026,8.5,-0.299,-0.207
+2024,12,Silverstone,Qualifying,GAS,Alpine,20.0,4.026,12.5,0.251,0.48
+2024,13,Budapest,Qualifying,NOR,McLaren,1.0,-1.392,1.75,-0.726,-0.977
+2024,13,Budapest,Qualifying,PIA,McLaren,2.0,-1.363,7.0,-0.467,-0.399
+2024,13,Budapest,Qualifying,VER,Red Bull Racing,3.0,-1.331,2.0,-0.859,-0.891
+2024,13,Budapest,Qualifying,SAI,Ferrari,4.0,-0.769,3.75,-0.643,-0.77
+2024,13,Budapest,Qualifying,HAM,Mercedes,5.0,-0.559,8.0,-0.243,-0.265
+2024,13,Budapest,Qualifying,LEC,Ferrari,6.0,-0.491,5.5,-0.581,-0.369
+2024,13,Budapest,Qualifying,ALO,Aston Martin,7.0,-0.307,11.5,-0.026,0.075
+2024,13,Budapest,Qualifying,STR,Aston Martin,8.0,-0.04,10.5,0.161,0.14
+2024,13,Budapest,Qualifying,RIC,Racing Bulls,9.0,0.23,13.5,0.024,0.248
+2024,13,Budapest,Qualifying,TSU,Racing Bulls,10.0,0.27,12.5,0.105,0.204
+2024,13,Budapest,Qualifying,HUL,Haas F1 Team,11.0,-0.119,15.75,0.22,0.259
+2024,13,Budapest,Qualifying,BOT,Audi,12.0,-0.03,17.5,0.153,0.135
+2024,13,Budapest,Qualifying,ALB,Williams,13.0,0.03,15.5,0.377,0.267
+2024,13,Budapest,Qualifying,SAR,Williams,14.0,0.181,17.5,0.563,0.859
+2024,13,Budapest,Qualifying,MAG,Haas F1 Team,15.0,0.188,12.0,0.379,0.332
+2024,13,Budapest,Qualifying,PER,Red Bull Racing,16.0,0.208,8.0,-0.373,-0.218
+2024,13,Budapest,Qualifying,RUS,Mercedes,17.0,0.315,4.0,-0.457,-0.387
+2024,13,Budapest,Qualifying,ZHO,Audi,18.0,0.405,13.0,0.374,0.83
+2024,13,Budapest,Qualifying,OCO,Alpine,19.0,0.421,14.5,0.4,0.671
+2024,13,Budapest,Qualifying,GAS,Alpine,20.0,0.573,16.25,0.428,0.66
+2024,14,Spa-Francorchamps,Qualifying,VER,Red Bull Racing,1.0,-1.187,1.75,-0.846,-0.772
+2024,14,Spa-Francorchamps,Qualifying,LEC,Ferrari,2.0,-0.661,5.5,-0.571,-0.378
+2024,14,Spa-Francorchamps,Qualifying,PER,Red Bull Racing,3.0,-0.651,9.5,-0.213,-0.195
+2024,14,Spa-Francorchamps,Qualifying,HAM,Mercedes,4.0,-0.59,5.5,-0.442,-0.397
+2024,14,Spa-Francorchamps,Qualifying,NOR,McLaren,5.0,-0.461,1.25,-0.804,-0.78
+2024,14,Spa-Francorchamps,Qualifying,PIA,McLaren,6.0,-0.42,4.0,-0.656,-0.404
+2024,14,Spa-Francorchamps,Qualifying,RUS,Mercedes,7.0,-0.281,6.5,-0.504,-0.362
+2024,14,Spa-Francorchamps,Qualifying,SAI,Ferrari,8.0,-0.022,5.0,-0.564,-0.458
+2024,14,Spa-Francorchamps,Qualifying,ALO,Aston Martin,9.0,0.232,10.75,-0.081,-0.034
+2024,14,Spa-Francorchamps,Qualifying,OCO,Alpine,10.0,0.272,11.0,0.254,0.657
+2024,14,Spa-Francorchamps,Qualifying,ALB,Williams,11.0,-0.164,11.25,0.184,0.339
+2024,14,Spa-Francorchamps,Qualifying,GAS,Alpine,12.0,-0.021,14.75,0.313,0.395
+2024,14,Spa-Francorchamps,Qualifying,RIC,Racing Bulls,13.0,0.021,15.25,0.273,0.274
+2024,14,Spa-Francorchamps,Qualifying,BOT,Audi,14.0,0.093,15.75,0.406,0.317
+2024,14,Spa-Francorchamps,Qualifying,STR,Aston Martin,15.0,0.933,11.5,0.09,0.008
+2024,14,Spa-Francorchamps,Qualifying,HUL,Haas F1 Team,16.0,0.514,12.75,0.179,0.393
+2024,14,Spa-Francorchamps,Qualifying,MAG,Haas F1 Team,17.0,0.682,13.5,0.311,0.444
+2024,14,Spa-Francorchamps,Qualifying,TSU,Racing Bulls,18.0,0.763,16.5,0.325,0.31
+2024,14,Spa-Francorchamps,Qualifying,SAR,Williams,19.0,1.32,18.5,0.517,0.967
+2024,14,Spa-Francorchamps,Qualifying,ZHO,Audi,20.0,1.796,19.5,0.625,0.855
+2024,15,Zandvoort,Qualifying,NOR,McLaren,1.0,-1.458,3.0,-0.74,-0.497
+2024,15,Zandvoort,Qualifying,VER,Red Bull Racing,2.0,-0.947,3.0,-0.745,-0.617
+2024,15,Zandvoort,Qualifying,PIA,McLaren,3.0,-0.741,3.0,-0.651,-0.61
+2024,15,Zandvoort,Qualifying,RUS,Mercedes,4.0,-0.638,3.5,-0.618,-0.776
+2024,15,Zandvoort,Qualifying,PER,Red Bull Racing,5.0,-0.391,10.0,-0.157,-0.172
+2024,15,Zandvoort,Qualifying,LEC,Ferrari,6.0,-0.153,8.0,-0.378,-0.206
+2024,15,Zandvoort,Qualifying,ALO,Aston Martin,7.0,-0.08,7.5,-0.173,0.067
+2024,15,Zandvoort,Qualifying,STR,Aston Martin,8.0,0.242,11.0,0.05,-0.001
+2024,15,Zandvoort,Qualifying,GAS,Alpine,9.0,0.414,15.5,0.327,0.461
+2024,15,Zandvoort,Qualifying,SAI,Ferrari,10.0,-0.054,11.5,-0.216,-0.289
+2024,15,Zandvoort,Qualifying,HAM,Mercedes,11.0,-0.005,3.0,-0.599,-0.532
+2024,15,Zandvoort,Qualifying,TSU,Racing Bulls,12.0,0.005,11.0,0.096,0.385
+2024,15,Zandvoort,Qualifying,HUL,Haas F1 Team,13.0,0.377,14.5,0.251,0.554
+2024,15,Zandvoort,Qualifying,MAG,Haas F1 Team,14.0,0.491,12.0,0.267,0.609
+2024,15,Zandvoort,Qualifying,RIC,Racing Bulls,15.0,0.51,12.5,0.137,0.176
+2024,15,Zandvoort,Qualifying,OCO,Alpine,16.0,0.584,14.5,0.322,0.609
+2024,15,Zandvoort,Qualifying,BOT,Audi,17.0,0.829,17.5,0.467,0.665
+2024,15,Zandvoort,Qualifying,ZHO,Audi,18.0,2.379,17.0,0.628,0.797
+2024,15,Zandvoort,Qualifying,ALB,Williams,,,12.0,0.168,0.505
+2024,16,Monza,Qualifying,NOR,McLaren,1.0,-1.185,2.5,-0.768,-0.379
+2024,16,Monza,Qualifying,PIA,McLaren,2.0,-1.047,4.0,-0.696,-0.428
+2024,16,Monza,Qualifying,RUS,Mercedes,3.0,-1.042,6.5,-0.451,-0.417
+2024,16,Monza,Qualifying,LEC,Ferrari,4.0,-1.016,5.5,-0.553,-0.351
+2024,16,Monza,Qualifying,SAI,Ferrari,5.0,-1.008,5.5,-0.509,-0.301
+2024,16,Monza,Qualifying,HAM,Mercedes,6.0,-0.95,2.75,-0.492,-0.507
+2024,16,Monza,Qualifying,VER,Red Bull Racing,7.0,-0.308,1.25,-0.834,-0.915
+2024,16,Monza,Qualifying,PER,Red Bull Racing,8.0,-0.258,11.5,-0.235,-0.274
+2024,16,Monza,Qualifying,ALB,Williams,9.0,0.041,11.0,0.171,0.256
+2024,16,Monza,Qualifying,HUL,Haas F1 Team,10.0,0.091,9.0,0.138,0.174
+2024,16,Monza,Qualifying,ALO,Aston Martin,11.0,-0.114,10.0,-0.098,-0.05
+2024,16,Monza,Qualifying,RIC,Racing Bulls,12.0,-0.041,12.0,0.227,0.207
+2024,16,Monza,Qualifying,MAG,Haas F1 Team,13.0,0.234,16.0,0.373,0.329
+2024,16,Monza,Qualifying,GAS,Alpine,14.0,0.285,17.0,0.327,0.402
+2024,16,Monza,Qualifying,OCO,Alpine,15.0,0.32,17.0,0.386,0.517
+2024,16,Monza,Qualifying,TSU,Racing Bulls,16.0,0.204,15.0,0.283,0.312
+2024,16,Monza,Qualifying,STR,Aston Martin,17.0,0.29,12.0,0.109,0.058
+2024,16,Monza,Qualifying,COL,Williams,18.0,0.35,18.5,0.161,0.314
+2024,16,Monza,Qualifying,BOT,Audi,19.0,0.4,13.5,0.281,0.201
+2024,16,Monza,Qualifying,ZHO,Audi,20.0,0.831,19.5,0.654,0.841
+2024,17,Baku,Qualifying,LEC,Ferrari,1.0,-1.132,3.25,-0.627,-0.719
+2024,17,Baku,Qualifying,PIA,McLaren,2.0,-0.815,5.0,-0.572,-0.33
+2024,17,Baku,Qualifying,SAI,Ferrari,3.0,-0.698,6.0,-0.547,-0.321
+2024,17,Baku,Qualifying,PER,Red Bull Racing,4.0,-0.69,6.0,-0.408,-0.233
+2024,17,Baku,Qualifying,RUS,Mercedes,5.0,-0.63,8.0,-0.446,-0.458
+2024,17,Baku,Qualifying,VER,Red Bull Racing,6.0,-0.483,1.75,-0.859,-0.893
+2024,17,Baku,Qualifying,HAM,Mercedes,7.0,-0.221,4.0,-0.53,-0.671
+2024,17,Baku,Qualifying,ALO,Aston Martin,8.0,-0.142,8.5,-0.15,-0.072
+2024,17,Baku,Qualifying,COL,Williams,9.0,0.017,17.75,0.548,0.747
+2024,17,Baku,Qualifying,ALB,Williams,10.0,0.342,12.5,0.204,0.382
+2024,17,Baku,Qualifying,BEA,Haas F1 Team,11.0,0.0,11.5,0.012,-0.095
+2024,17,Baku,Qualifying,TSU,Racing Bulls,12.0,0.066,14.5,0.302,0.272
+2024,17,Baku,Qualifying,HUL,Haas F1 Team,13.0,0.219,11.75,0.095,-0.039
+2024,17,Baku,Qualifying,STR,Aston Martin,14.0,0.428,10.25,0.004,-0.071
+2024,17,Baku,Qualifying,RIC,Racing Bulls,15.0,-0.006,13.5,0.256,0.177
+2024,17,Baku,Qualifying,NOR,McLaren,16.0,0.054,3.5,-0.704,-0.475
+2024,17,Baku,Qualifying,BOT,Audi,17.0,0.063,17.25,0.537,0.482
+2024,17,Baku,Qualifying,ZHO,Audi,18.0,0.676,19.75,0.747,0.897
+2024,17,Baku,Qualifying,OCO,Alpine,19.0,0.928,18.25,0.435,0.599
+2024,17,Baku,Qualifying,GAS,Alpine,,,17.0,0.389,0.646
+2024,18,Marina Bay,Qualifying,NOR,McLaren,1.0,-0.958,2.75,-0.696,-0.607
+2024,18,Marina Bay,Qualifying,VER,Red Bull Racing,2.0,-0.732,3.25,-0.707,-0.588
+2024,18,Marina Bay,Qualifying,HAM,Mercedes,3.0,-0.606,10.0,-0.348,-0.31
+2024,18,Marina Bay,Qualifying,RUS,Mercedes,4.0,-0.576,8.25,-0.476,-0.406
+2024,18,Marina Bay,Qualifying,PIA,McLaren,5.0,-0.48,3.5,-0.645,-0.368
+2024,18,Marina Bay,Qualifying,HUL,Haas F1 Team,6.0,-0.299,14.0,0.279,0.304
+2024,18,Marina Bay,Qualifying,ALO,Aston Martin,7.0,-0.189,9.5,0.024,0.142
+2024,18,Marina Bay,Qualifying,TSU,Racing Bulls,8.0,-0.032,10.0,-0.008,0.215
+2024,18,Marina Bay,Qualifying,LEC,Ferrari,9.0,-0.779,2.0,-0.728,-0.715
+2024,18,Marina Bay,Qualifying,SAI,Ferrari,10.0,-0.376,4.0,-0.631,-0.591
+2024,18,Marina Bay,Qualifying,ALB,Williams,11.0,0.032,9.0,0.11,0.044
+2024,18,Marina Bay,Qualifying,COL,Williams,12.0,0.04,13.0,0.248,0.187
+2024,18,Marina Bay,Qualifying,PER,Red Bull Racing,13.0,0.15,10.25,-0.227,-0.242
+2024,18,Marina Bay,Qualifying,MAG,Haas F1 Team,14.0,0.232,17.5,0.467,0.655
+2024,18,Marina Bay,Qualifying,OCO,Alpine,15.0,0.362,14.75,0.232,0.045
+2024,18,Marina Bay,Qualifying,RIC,Racing Bulls,16.0,0.236,10.0,0.035,0.217
+2024,18,Marina Bay,Qualifying,STR,Aston Martin,17.0,0.246,14.0,0.234,0.186
+2024,18,Marina Bay,Qualifying,GAS,Alpine,18.0,0.488,15.5,0.179,0.113
+2024,18,Marina Bay,Qualifying,BOT,Audi,19.0,0.777,19.25,0.594,0.739
+2024,18,Marina Bay,Qualifying,ZHO,Audi,20.0,1.312,19.5,0.771,0.968
+2024,19,Austin,Sprint Qualifying,VER,Red Bull Racing,1.0,-0.8,2.25,-0.721,-0.818
+2024,19,Austin,Sprint Qualifying,RUS,Mercedes,2.0,-0.787,5.5,-0.522,-0.391
+2024,19,Austin,Sprint Qualifying,LEC,Ferrari,3.0,-0.556,2.5,-0.705,-0.722
+2024,19,Austin,Sprint Qualifying,NOR,McLaren,4.0,-0.53,4.5,-0.689,-0.44
+2024,19,Austin,Sprint Qualifying,SAI,Ferrari,5.0,-0.524,4.5,-0.618,-0.712
+2024,19,Austin,Sprint Qualifying,HUL,Haas F1 Team,6.0,-0.423,11.0,0.04,-0.052
+2024,19,Austin,Sprint Qualifying,HAM,Mercedes,7.0,-0.213,6.0,-0.479,-0.37
+2024,19,Austin,Sprint Qualifying,MAG,Haas F1 Team,8.0,-0.191,12.5,0.198,0.06
+2024,19,Austin,Sprint Qualifying,TSU,Racing Bulls,9.0,0.244,12.0,0.105,0.085
+2024,19,Austin,Sprint Qualifying,COL,Williams,10.0,0.895,15.75,0.325,0.491
+2024,19,Austin,Sprint Qualifying,PER,Red Bull Racing,11.0,0.328,11.5,-0.158,-0.223
+2024,19,Austin,Sprint Qualifying,GAS,Alpine,12.0,0.456,13.5,0.298,0.272
+2024,19,Austin,Sprint Qualifying,STR,Aston Martin,13.0,-0.216,15.5,0.182,0.168
+2024,19,Austin,Sprint Qualifying,ALO,Aston Martin,14.0,-0.097,9.0,-0.135,-0.113
+2024,19,Austin,Sprint Qualifying,LAW,Racing Bulls,15.0,0.097,12.75,0.188,0.072
+2024,19,Austin,Sprint Qualifying,PIA,McLaren,16.0,0.378,3.25,-0.65,-0.27
+2024,19,Austin,Sprint Qualifying,OCO,Alpine,17.0,0.416,17.5,0.376,0.182
+2024,19,Austin,Sprint Qualifying,ALB,Williams,18.0,0.563,12.0,0.301,0.229
+2024,19,Austin,Sprint Qualifying,BOT,Audi,19.0,0.663,18.5,0.623,0.789
+2024,19,Austin,Sprint Qualifying,ZHO,Audi,20.0,2.075,20.0,0.781,0.955
+2024,19,Austin,Qualifying,NOR,McLaren,1.0,-1.076,4.5,-0.689,-0.44
+2024,19,Austin,Qualifying,VER,Red Bull Racing,2.0,-1.042,2.25,-0.721,-0.818
+2024,19,Austin,Qualifying,SAI,Ferrari,3.0,-0.727,4.5,-0.618,-0.712
+2024,19,Austin,Qualifying,LEC,Ferrari,4.0,-0.632,2.5,-0.705,-0.722
+2024,19,Austin,Qualifying,PIA,McLaren,5.0,-0.404,3.25,-0.65,-0.27
+2024,19,Austin,Qualifying,RUS,Mercedes,6.0,-0.378,5.5,-0.522,-0.391
+2024,19,Austin,Qualifying,GAS,Alpine,7.0,-0.331,13.5,0.298,0.272
+2024,19,Austin,Qualifying,ALO,Aston Martin,8.0,-0.015,9.0,-0.135,-0.113
+2024,19,Austin,Qualifying,MAG,Haas F1 Team,9.0,0.171,12.5,0.198,0.06
+2024,19,Austin,Qualifying,PER,Red Bull Racing,10.0,-0.51,11.5,-0.158,-0.223
+2024,19,Austin,Qualifying,TSU,Racing Bulls,11.0,0.015,12.0,0.105,0.085
+2024,19,Austin,Qualifying,HUL,Haas F1 Team,12.0,0.056,11.0,0.04,-0.052
+2024,19,Austin,Qualifying,OCO,Alpine,13.0,0.114,17.5,0.376,0.182
+2024,19,Austin,Qualifying,STR,Aston Martin,14.0,0.289,15.5,0.182,0.168
+2024,19,Austin,Qualifying,LAW,Racing Bulls,15.0,-0.587,12.75,0.188,0.072
+2024,19,Austin,Qualifying,ALB,Williams,16.0,0.18,12.0,0.301,0.229
+2024,19,Austin,Qualifying,COL,Williams,17.0,0.191,15.75,0.325,0.491
+2024,19,Austin,Qualifying,BOT,Audi,18.0,0.288,18.5,0.623,0.789
+2024,19,Austin,Qualifying,HAM,Mercedes,19.0,0.29,6.0,-0.479,-0.37
+2024,19,Austin,Qualifying,ZHO,Audi,20.0,0.37,20.0,0.781,0.955
+2024,20,Mexico City,Qualifying,SAI,Ferrari,1.0,-1.29,3.25,-0.652,-0.587
+2024,20,Mexico City,Qualifying,VER,Red Bull Racing,2.0,-0.993,6.0,-0.576,-0.625
+2024,20,Mexico City,Qualifying,NOR,McLaren,3.0,-0.876,5.0,-0.721,-0.443
+2024,20,Mexico City,Qualifying,LEC,Ferrari,4.0,-0.87,4.0,-0.695,-0.588
+2024,20,Mexico City,Qualifying,RUS,Mercedes,5.0,-0.75,1.75,-0.64,-0.721
+2024,20,Mexico City,Qualifying,HAM,Mercedes,6.0,-0.361,7.5,-0.354,-0.228
+2024,20,Mexico City,Qualifying,MAG,Haas F1 Team,7.0,-0.052,9.5,0.13,-0.054
+2024,20,Mexico City,Qualifying,GAS,Alpine,8.0,-0.044,15.5,0.308,0.228
+2024,20,Mexico City,Qualifying,ALB,Williams,9.0,0.184,17.0,0.408,0.764
+2024,20,Mexico City,Qualifying,HUL,Haas F1 Team,10.0,0.579,11.5,0.068,-0.022
+2024,20,Mexico City,Qualifying,TSU,Racing Bulls,11.0,-0.047,7.5,-0.009,-0.145
+2024,20,Mexico City,Qualifying,LAW,Racing Bulls,12.0,-0.004,14.0,0.269,-0.026
+2024,20,Mexico City,Qualifying,ALO,Aston Martin,13.0,0.004,11.5,-0.055,0.291
+2024,20,Mexico City,Qualifying,STR,Aston Martin,14.0,0.169,17.0,0.273,0.388
+2024,20,Mexico City,Qualifying,BOT,Audi,15.0,0.856,14.0,0.369,0.385
+2024,20,Mexico City,Qualifying,COL,Williams,16.0,0.251,15.5,0.333,0.152
+2024,20,Mexico City,Qualifying,PIA,McLaren,17.0,0.302,4.5,-0.565,-0.245
+2024,20,Mexico City,Qualifying,PER,Red Bull Racing,18.0,0.32,9.0,-0.171,-0.278
+2024,20,Mexico City,Qualifying,OCO,Alpine,19.0,0.328,16.5,0.345,-0.009
+2024,20,Mexico City,Qualifying,ZHO,Audi,20.0,0.924,19.5,0.687,0.685
+2024,21,São Paulo,Sprint Qualifying,PIA,McLaren,1.0,-1.391,5.5,-0.532,-0.222
+2024,21,São Paulo,Sprint Qualifying,NOR,McLaren,2.0,-1.349,3.0,-0.793,-0.924
+2024,21,São Paulo,Sprint Qualifying,LEC,Ferrari,3.0,-1.022,4.0,-0.606,-0.42
+2024,21,São Paulo,Sprint Qualifying,VER,Red Bull Racing,4.0,-0.926,8.0,-0.707,-0.651
+2024,21,São Paulo,Sprint Qualifying,SAI,Ferrari,5.0,-0.871,5.25,-0.526,-0.359
+2024,21,São Paulo,Sprint Qualifying,RUS,Mercedes,6.0,-0.601,2.75,-0.569,-0.626
+2024,21,São Paulo,Sprint Qualifying,GAS,Alpine,7.0,-0.341,11.5,0.136,0.102
+2024,21,São Paulo,Sprint Qualifying,LAW,Racing Bulls,8.0,0.122,14.0,0.246,0.355
+2024,21,São Paulo,Sprint Qualifying,ALB,Williams,9.0,0.32,9.75,0.075,0.103
+2024,21,São Paulo,Sprint Qualifying,BEA,Haas F1 Team,10.0,-0.529,7.0,-0.166,-0.21
+2024,21,São Paulo,Sprint Qualifying,HAM,Mercedes,11.0,-0.077,11.0,-0.187,-0.219
+2024,21,São Paulo,Sprint Qualifying,HUL,Haas F1 Team,12.0,-0.043,8.0,-0.114,-0.088
+2024,21,São Paulo,Sprint Qualifying,PER,Red Bull Racing,13.0,0.043,15.5,-0.053,-0.107
+2024,21,São Paulo,Sprint Qualifying,COL,Williams,14.0,0.407,13.75,0.23,0.3
+2024,21,São Paulo,Sprint Qualifying,BOT,Audi,15.0,0.871,16.5,0.576,0.69
+2024,21,São Paulo,Sprint Qualifying,ALO,Aston Martin,16.0,0.334,9.0,-0.009,0.115
+2024,21,São Paulo,Sprint Qualifying,OCO,Alpine,17.0,0.44,18.0,0.456,0.367
+2024,21,São Paulo,Sprint Qualifying,TSU,Racing Bulls,18.0,0.539,11.0,0.118,0.148
+2024,21,São Paulo,Sprint Qualifying,STR,Aston Martin,19.0,0.767,16.5,0.305,0.339
+2024,21,São Paulo,Sprint Qualifying,ZHO,Audi,20.0,3.201,20.0,0.787,0.902
+2024,21,São Paulo,Qualifying,NOR,McLaren,1.0,-2.684,3.0,-0.793,-0.924
+2024,21,São Paulo,Qualifying,RUS,Mercedes,2.0,-2.477,2.75,-0.569,-0.626
+2024,21,São Paulo,Qualifying,TSU,Racing Bulls,3.0,-1.838,11.0,0.118,0.148
+2024,21,São Paulo,Qualifying,OCO,Alpine,4.0,-1.401,18.0,0.456,0.367
+2024,21,São Paulo,Qualifying,LAW,Racing Bulls,5.0,-1.391,14.0,0.246,0.355
+2024,21,São Paulo,Qualifying,LEC,Ferrari,6.0,-1.341,4.0,-0.606,-0.42
+2024,21,São Paulo,Qualifying,ALB,Williams,7.0,-1.183,9.75,0.075,0.103
+2024,21,São Paulo,Qualifying,PIA,McLaren,8.0,-1.148,5.5,-0.532,-0.222
+2024,21,São Paulo,Qualifying,ALO,Aston Martin,9.0,2.316,9.0,-0.009,0.115
+2024,21,São Paulo,Qualifying,STR,Aston Martin,10.0,-0.928,16.5,0.305,0.339
+2024,21,São Paulo,Qualifying,BOT,Audi,11.0,-0.766,16.5,0.576,0.69
+2024,21,São Paulo,Qualifying,VER,Red Bull Racing,12.0,0.766,8.0,-0.707,-0.651
+2024,21,São Paulo,Qualifying,PER,Red Bull Racing,13.0,1.222,15.5,-0.053,-0.107
+2024,21,São Paulo,Qualifying,SAI,Ferrari,14.0,2.316,5.25,-0.526,-0.359
+2024,21,São Paulo,Qualifying,GAS,Alpine,15.0,2.316,11.5,0.136,0.102
+2024,21,São Paulo,Qualifying,HAM,Mercedes,16.0,0.909,11.0,-0.187,-0.219
+2024,21,São Paulo,Qualifying,BEA,Haas F1 Team,17.0,0.999,7.0,-0.166,-0.21
+2024,21,São Paulo,Qualifying,COL,Williams,18.0,1.045,13.75,0.23,0.3
+2024,21,São Paulo,Qualifying,HUL,Haas F1 Team,19.0,1.447,8.0,-0.114,-0.088
+2024,21,São Paulo,Qualifying,ZHO,Audi,20.0,2.174,20.0,0.787,0.902
+2024,22,Las Vegas,Qualifying,RUS,Mercedes,1.0,-0.86,3.25,-0.689,-0.551
+2024,22,Las Vegas,Qualifying,SAI,Ferrari,2.0,-0.753,4.5,-0.555,-0.207
+2024,22,Las Vegas,Qualifying,GAS,Alpine,3.0,-0.478,6.5,0.039,-0.077
+2024,22,Las Vegas,Qualifying,LEC,Ferrari,4.0,-0.349,3.5,-0.636,-0.284
+2024,22,Las Vegas,Qualifying,VER,Red Bull Racing,5.0,-0.334,6.75,-0.499,-0.517
+2024,22,Las Vegas,Qualifying,NOR,McLaren,6.0,-0.106,1.5,-0.79,-0.91
+2024,22,Las Vegas,Qualifying,TSU,Racing Bulls,7.0,-0.083,10.0,0.112,0.051
+2024,22,Las Vegas,Qualifying,PIA,McLaren,8.0,-0.078,7.0,-0.521,-0.356
+2024,22,Las Vegas,Qualifying,HUL,Haas F1 Team,9.0,-0.047,10.5,-0.017,-0.089
+2024,22,Las Vegas,Qualifying,HAM,Mercedes,10.0,4.14,6.5,-0.452,-0.566
+2024,22,Las Vegas,Qualifying,OCO,Alpine,11.0,-0.041,15.25,0.253,0.072
+2024,22,Las Vegas,Qualifying,MAG,Haas F1 Team,12.0,0.041,7.5,0.009,0.065
+2024,22,Las Vegas,Qualifying,ZHO,Audi,13.0,0.332,19.5,0.765,0.703
+2024,22,Las Vegas,Qualifying,COL,Williams,14.0,0.53,19.0,0.427,0.49
+2024,22,Las Vegas,Qualifying,LAW,Racing Bulls,15.0,1.079,13.5,0.219,0.097
+2024,22,Las Vegas,Qualifying,PER,Red Bull Racing,16.0,0.414,15.5,0.057,0.041
+2024,22,Las Vegas,Qualifying,ALO,Aston Martin,17.0,0.525,13.5,0.037,0.241
+2024,22,Las Vegas,Qualifying,ALB,Williams,18.0,0.704,15.0,0.285,0.25
+2024,22,Las Vegas,Qualifying,BOT,Audi,19.0,0.71,15.5,0.402,0.17
+2024,22,Las Vegas,Qualifying,STR,Aston Martin,20.0,0.768,15.75,0.265,0.3
+2024,23,Lusail,Sprint Qualifying,NOR,McLaren,1.0,-1.339,1.5,-0.793,-0.941
+2024,23,Lusail,Sprint Qualifying,RUS,Mercedes,2.0,-1.261,5.0,-0.479,-0.494
+2024,23,Lusail,Sprint Qualifying,PIA,McLaren,3.0,-1.143,4.5,-0.57,-0.592
+2024,23,Lusail,Sprint Qualifying,SAI,Ferrari,4.0,-1.007,4.25,-0.618,-0.262
+2024,23,Lusail,Sprint Qualifying,LEC,Ferrari,5.0,-0.974,2.0,-0.732,-0.734
+2024,23,Lusail,Sprint Qualifying,VER,Red Bull Racing,6.0,-0.965,7.75,-0.425,-0.598
+2024,23,Lusail,Sprint Qualifying,HAM,Mercedes,7.0,-0.769,11.25,-0.165,-0.207
+2024,23,Lusail,Sprint Qualifying,GAS,Alpine,8.0,-0.147,11.0,0.153,0.04
+2024,23,Lusail,Sprint Qualifying,HUL,Haas F1 Team,9.0,-0.011,12.75,0.017,-0.011
+2024,23,Lusail,Sprint Qualifying,LAW,Racing Bulls,10.0,0.593,12.0,0.102,0.013
+2024,23,Lusail,Sprint Qualifying,ALO,Aston Martin,11.0,-0.051,13.0,0.035,-0.041
+2024,23,Lusail,Sprint Qualifying,ALB,Williams,12.0,0.063,10.0,0.08,0.223
+2024,23,Lusail,Sprint Qualifying,BOT,Audi,13.0,0.078,12.0,0.294,0.363
+2024,23,Lusail,Sprint Qualifying,STR,Aston Martin,14.0,0.153,12.0,0.163,0.066
+2024,23,Lusail,Sprint Qualifying,MAG,Haas F1 Team,15.0,0.323,12.25,0.202,0.095
+2024,23,Lusail,Sprint Qualifying,PER,Red Bull Racing,16.0,0.011,17.0,0.157,-0.037
+2024,23,Lusail,Sprint Qualifying,TSU,Racing Bulls,17.0,0.016,6.75,-0.112,-0.007
+2024,23,Lusail,Sprint Qualifying,OCO,Alpine,18.0,0.241,17.5,0.389,0.534
+2024,23,Lusail,Sprint Qualifying,ZHO,Audi,19.0,0.293,18.5,0.61,0.759
+2024,23,Lusail,Sprint Qualifying,COL,Williams,20.0,0.875,19.0,0.407,0.475
+2024,23,Lusail,Qualifying,VER,Red Bull Racing,1.0,-1.076,7.75,-0.425,-0.598
+2024,23,Lusail,Qualifying,RUS,Mercedes,2.0,-1.007,5.0,-0.479,-0.494
+2024,23,Lusail,Qualifying,NOR,McLaren,3.0,-0.763,1.5,-0.793,-0.941
+2024,23,Lusail,Qualifying,PIA,McLaren,4.0,-0.692,4.5,-0.57,-0.592
+2024,23,Lusail,Qualifying,LEC,Ferrari,5.0,-0.663,2.0,-0.732,-0.734
+2024,23,Lusail,Qualifying,HAM,Mercedes,6.0,-0.466,11.25,-0.165,-0.207
+2024,23,Lusail,Qualifying,SAI,Ferrari,7.0,-0.429,4.25,-0.618,-0.262
+2024,23,Lusail,Qualifying,ALO,Aston Martin,8.0,-0.168,13.0,0.035,-0.041
+2024,23,Lusail,Qualifying,PER,Red Bull Racing,9.0,0.048,17.0,0.157,-0.037
+2024,23,Lusail,Qualifying,MAG,Haas F1 Team,10.0,0.141,12.25,0.202,0.095
+2024,23,Lusail,Qualifying,GAS,Alpine,11.0,-0.128,11.0,0.153,0.04
+2024,23,Lusail,Qualifying,ZHO,Audi,12.0,-0.048,18.5,0.61,0.759
+2024,23,Lusail,Qualifying,BOT,Audi,13.0,0.237,12.0,0.294,0.363
+2024,23,Lusail,Qualifying,TSU,Racing Bulls,14.0,0.286,6.75,-0.112,-0.007
+2024,23,Lusail,Qualifying,STR,Aston Martin,15.0,0.46,12.0,0.163,0.066
+2024,23,Lusail,Qualifying,ALB,Williams,16.0,0.547,10.0,0.08,0.223
+2024,23,Lusail,Qualifying,LAW,Racing Bulls,17.0,0.573,12.0,0.102,0.013
+2024,23,Lusail,Qualifying,HUL,Haas F1 Team,18.0,0.611,12.75,0.017,-0.011
+2024,23,Lusail,Qualifying,COL,Williams,19.0,0.799,19.0,0.407,0.475
+2024,23,Lusail,Qualifying,OCO,Alpine,20.0,0.947,17.5,0.389,0.534
+2024,24,Yas Island,Qualifying,NOR,McLaren,1.0,-0.817,1.5,-0.827,-0.749
+2024,24,Yas Island,Qualifying,PIA,McLaren,2.0,-0.563,3.5,-0.619,-0.509
+2024,24,Yas Island,Qualifying,SAI,Ferrari,3.0,-0.539,6.0,-0.547,-0.297
+2024,24,Yas Island,Qualifying,HUL,Haas F1 Team,4.0,-0.464,9.25,-0.113,-0.111
+2024,24,Yas Island,Qualifying,VER,Red Bull Racing,5.0,-0.393,11.5,-0.338,-0.678
+2024,24,Yas Island,Qualifying,GAS,Alpine,6.0,-0.346,10.0,0.146,0.183
+2024,24,Yas Island,Qualifying,RUS,Mercedes,7.0,-0.166,5.75,-0.569,-0.615
+2024,24,Yas Island,Qualifying,ALO,Aston Martin,8.0,-0.089,14.5,0.053,0.047
+2024,24,Yas Island,Qualifying,BOT,Audi,9.0,-0.079,11.5,0.244,0.083
+2024,24,Yas Island,Qualifying,PER,Red Bull Racing,10.0,-0.007,14.25,0.117,0.011
+2024,24,Yas Island,Qualifying,TSU,Racing Bulls,11.0,0.007,11.0,0.162,0.232
+2024,24,Yas Island,Qualifying,LAW,Racing Bulls,12.0,0.071,11.0,0.251,0.167
+2024,24,Yas Island,Qualifying,STR,Aston Martin,13.0,0.448,18.0,0.399,0.473
+2024,24,Yas Island,Qualifying,LEC,Ferrari,14.0,0.507,2.25,-0.694,-0.717
+2024,24,Yas Island,Qualifying,MAG,Haas F1 Team,15.0,0.56,8.5,-0.019,-0.086
+2024,24,Yas Island,Qualifying,ALB,Williams,16.0,0.014,11.0,0.085,0.241
+2024,24,Yas Island,Qualifying,ZHO,Audi,17.0,0.085,16.5,0.569,0.616
+2024,24,Yas Island,Qualifying,HAM,Mercedes,18.0,0.094,6.5,-0.339,-0.113
+2024,24,Yas Island,Qualifying,COL,Williams,19.0,0.124,17.5,0.301,0.139
+2024,24,Yas Island,Qualifying,DOO,Alpine,20.0,0.356,20.0,0.224,0.464

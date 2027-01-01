@@ -68,7 +68,7 @@ def history():
         "driver_number": [1, 2, 3, 4], "name_acronym": ["A", "B", "C", "D"],
         "team_name": ["X", "X", "RB" if k == 1 else "Racing Bulls",
                       "RB" if k == 1 else "Racing Bulls"],
-        "pace_gap_pct": g,
+        "pace_gap_pct": g, "position": [1, 2, 3, 4],
     }) for k, g in gaps.items()], ignore_index=True)
     return target, index
 
@@ -84,10 +84,18 @@ def test_history_values(history):
 
 def test_results_never_leak_into_their_own_weekend(history):
     target, index = history
-    cols = ["driver_form", "team_form", "mate_gap", "season_sessions"]
+    cols = ["driver_form", "team_form", "mate_gap", "season_sessions",
+            "driver_places", "team_places"]
     before = features.history_features(target, index).set_index("session_key")[cols]
     changed = target.copy()
     changed.loc[changed["session_key"] == 2, "pace_gap_pct"] = [3.0, 1.0, 0.0, 0.5]
+    changed.loc[changed["session_key"] == 2, "position"] = [4, 3, 1, 2]
     after = features.history_features(changed, index).set_index("session_key")[cols]
     assert np.allclose(before.loc[[1, 2]], after.loc[[1, 2]], equal_nan=True)
-    assert not np.allclose(before.loc[3], after.loc[3])
+    for col in set(cols) - {"season_sessions"}:
+        assert not np.allclose(before.loc[3, col], after.loc[3, col])
+
+
+def test_newer_results_count_more():
+    assert features.recent(pd.Series([1.0, 1.0, 0.0])) < 2 / 3
+    assert features.recent(pd.Series([0.0, 1.0, 1.0])) > 2 / 3

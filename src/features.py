@@ -18,10 +18,12 @@ WET = ["INTERMEDIATE", "WET"]
 MAX_GAP = 5.0  # bigger gaps are traffic or crashes, not pace
 N_FORM = 5  # qualifying sessions used for form
 N_MATE = 10  # qualifying sessions used for the teammate gap
+HALF_LIFE = 6  # a result counts half as much after 6 more qualifying sessions
 
 GROUPS = {
-    "practice": ["best_gap", "soft_gap", "ideal_gap"],
-    "form": ["driver_form", "team_form"],
+    "practice": ["best_gap", "soft_gap", "ideal_gap",
+                 "best_rank", "ideal_rank", "team_rank"],
+    "form": ["driver_form", "team_form", "driver_places", "team_places"],
     "teammate": ["mate_gap"],
     "quality": ["practice_laps", "practice_wet", "has_fp2", "season_sessions"],
 }
@@ -100,7 +102,22 @@ def combine_practice(sessions):
     return out.join(has_fp2).reset_index()
 
 
+def add_ranks(df):
+    """Practice order from 0 (quickest) to 1 (slowest), plus the team's average."""
+    out = df.copy()
+    session = out.groupby("session_key")
+    out["best_rank"] = session["best_gap"].rank(pct=True)
+    out["ideal_rank"] = session["ideal_gap"].rank(pct=True)
+    out["team_rank"] = out.groupby(["session_key", "team"])["ideal_rank"].transform("mean")
+    return out
+
+
 # ---------- history ----------
+
+def recent(values):
+    """Average where newer results count more."""
+    return values.ewm(halflife=HALF_LIFE).mean().iloc[-1]
+
 
 def history_features(target, index):
     """Form and teammate gap, using only weekends before this one."""
@@ -116,6 +133,11 @@ def history_features(target, index):
     both = cars.transform("count") == 2
     df["vs_mate"] = (2 * (df["gap"] - cars.transform("mean"))).where(both)
 
+    # finishing place from 0 (pole) to 1 (last), so 20 and 22 cars compare
+    place = df.groupby("session_key")["position"]
+    df["place"] = (place.rank() - 1) / (place.transform("count") - 1)
+    df["team_place"] = df.groupby(["session_key", "team"])["place"].transform("mean")
+
     parts = []
     for when, weekend in df.groupby("weekend_start"):
         past = df[df["date"] < when].sort_values("date")
@@ -128,10 +150,16 @@ def history_features(target, index):
         w["mate_gap"] = w["name_acronym"].map(
             past.groupby("name_acronym")["vs_mate"].apply(
                 lambda g: g.dropna().tail(N_MATE).mean()))
+        w["driver_places"] = w["name_acronym"].map(
+            past.groupby("name_acronym")["place"].apply(recent))
+        w["team_places"] = w["team"].map(
+            past.drop_duplicates(["team", "session_key"])
+            .groupby("team")["team_place"].apply(recent))
         this_year = past[past["year"] == w["year"].iloc[0]]
         w["season_sessions"] = this_year["session_key"].nunique()
         parts.append(w)
-    return pd.concat(parts).drop(columns=["weekend_start", "gap", "vs_mate"])
+    return pd.concat(parts).drop(columns=["weekend_start", "gap", "vs_mate",
+                                          "place", "team_place"])
 
 
 def build(target, index):
@@ -142,7 +170,7 @@ def build(target, index):
         combine_practice(sessions), on=["meeting_key", "driver_number"], how="left")
     df["soft_gap"] = df["soft_gap"].fillna(df["best_gap"])
     df["practice_laps"] = df["practice_laps"].fillna(0)
-    return df.sort_values(["date", "position"]).reset_index(drop=True)
+    return add_ranks(df).sort_values(["date", "position"]).reset_index(drop=True)
 
 
 def report(df):
